@@ -1,0 +1,16 @@
+.sass-card {
+  padding: var(--space-4);
+  border-radius: var(--radius-md);
+  border: 1px solid var(--color-border);
+
+  background-color: var(--color-bg);
+  color: var(--color-text);
+
+  h3 {
+    margin-bottom: var(--space-2);
+  }
+
+  p {
+    margin-bottom: var(--space-3);
+  }
+}

@@ -1,0 +1,9 @@
+.sass-header {
+  padding: var(--space-3);
+
+  background-color: var(--color-bg);
+  color: var(--color-text);
+
+  border-bottom: 1px solid var(--color-border);
+  z-index: var(--z-header);
+}

@@ -1,0 +1,9 @@
+.cards {
+  display: grid;
+  gap: var(--space-4);
+  margin-top: var(--space-4);
+
+  @media (min-width: var(--bp-md)) {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}

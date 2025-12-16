@@ -1,0 +1,31 @@
+.sass-alert {
+  padding: var(--space-3);
+  border-radius: var(--radius-md);
+  border: 1px solid var(--color-border);
+
+  background-color: var(--color-bg);
+  color: var(--color-text);
+
+  strong {
+    display: block;
+    margin-bottom: var(--space-1);
+  }
+}
+
+/* Variantes */
+
+.sass-alert-info {
+  border-color: var(--color-primary);
+}
+
+.sass-alert-success {
+  border-color: var(--color-primary);
+}
+
+.sass-alert-warning {
+  border-color: var(--color-danger);
+}
+
+.sass-alert-danger {
+  border-color: var(--color-danger);
+}

@@ -1,0 +1,27 @@
+.sass-contact-form {
+  display: grid;
+  gap: var(--space-3);
+  max-width: 480px;
+  margin: var(--space-4) auto;
+
+  label {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-1);
+  }
+
+  input,
+  textarea {
+    padding: var(--space-2);
+    border-radius: var(--radius-sm);
+    border: 1px solid var(--color-border);
+
+    background-color: var(--color-bg);
+    color: var(--color-text);
+  }
+
+  textarea {
+    min-height: 120px;
+    resize: vertical;
+  }
+}
